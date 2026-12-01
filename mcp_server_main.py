@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Kosovo Legal Research, Multi-Tier Case Law & Citation Verification MCP Server (xk-legal-mcp)
-Version: 2.0.0 (Live National Legal Archive, Honest Citation Verification & Multi-Tier Court Engine)
+Version: 2.0.1 (Live National Legal Archive, Honest Citation Verification & Multi-Tier Court Engine)
 Organization: JurisAtlas
 License: MIT
 """
@@ -108,7 +108,7 @@ def get_client() -> httpx.AsyncClient:
     if _http_client is None or _http_client.is_closed:
         _http_client = httpx.AsyncClient(
             headers={
-                "User-Agent": "JurisAtlas-Legal-MCP/2.0 (+https://github.com/jurisatlas)",
+                "User-Agent": "JurisAtlas-Legal-MCP/2.0.1 (+https://github.com/jurisatlas)",
                 "Accept": "application/json, application/xml, text/html, */*",
             },
             timeout=30.0,
